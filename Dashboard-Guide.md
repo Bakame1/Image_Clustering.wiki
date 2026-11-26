@@ -1,5 +1,3 @@
-# Dashboard Guide
-
 The project includes an interactive dashboard built with Streamlit. It allows you to visually explore the clustering results and metrics.
 
 ## How to Launch
