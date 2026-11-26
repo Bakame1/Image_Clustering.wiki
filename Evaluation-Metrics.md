@@ -1,5 +1,3 @@
-# Evaluation Metrics
-
 To evaluate the quality of our unsupervised clustering, we use seven different metrics. They help us understand how well the clusters align with the true 20 categories.
 
 | Metric | Type | Interpretation | Rationale for Use |
