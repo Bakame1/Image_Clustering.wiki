@@ -1,5 +1,3 @@
-# Project Architecture
-
 This page describes the structure of the codebase and the role of each key file.
 
 ## 📂 File Structure
