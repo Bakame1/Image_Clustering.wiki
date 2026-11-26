@@ -1,15 +1,15 @@
 # SNACK Clustering Wiki
 
 ### 🚀 Getting Started
-*   [[Quickstart & Installation]]
-*   [[Project Architecture]]
-*   [[Dashboard Guide]]
+*   **[Quickstart & Installation](Quickstart-&-Installation)**
+*   **[Project Architecture](Project-Architecture)**
+*   **[Dashboard Guide](Dashboard-Guide)**
 
 ### 🧠 Core Concepts
-*   [[Feature Descriptors]]
-*   [[Clustering Algorithms]]
-*   [[Evaluation Metrics]]
+*   **[Feature Descriptors](Feature-Descriptors)**
+*   **[Clustering Algorithms](Clustering-Algorithms)**
+*   **[Evaluation Metrics](Evaluation-Metrics)**
 
 ### 📊 Results & Support
-*   [[Results & Analysis]]
-*   [[Troubleshooting & Improvement Roadmap]]
+*   **[Results & Analysis](Results-&-Analysis)**
+*   **[Troubleshooting & Improvement Roadmap](Troubleshooting-&-Improvement-Roadmap)**
