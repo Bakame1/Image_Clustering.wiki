@@ -1,5 +1,7 @@
 # SNACK Image Clustering Project
 
+<img width="1403" height="526" alt="image" src="https://github.com/user-attachments/assets/8f1e9772-c129-485d-bf96-e06c1881869b" />
+
 Welcome to the wiki for the **SNACK Image Clustering Project**. This project was developed as part of the Machine Learning course at **ET4 Info, Polytech Paris Saclay**.
 
 The goal is to build an unsupervised AI model that can group **952 images** of snacks from the [SNACK dataset](https://huggingface.co/datasets/Matthijs/snacks/tree/main) into **20 clusters** without using their original labels.
