@@ -1,5 +1,3 @@
-# Feature Descriptors
-
 Features are measurable properties of an image (like color, texture, or shapes) that help the clustering algorithms group similar images together. This project compares six different descriptors.
 
 ## 1. HIST (Color Histogram)
