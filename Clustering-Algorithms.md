@@ -1,5 +1,3 @@
-# Clustering Algorithms
-
 This project compares three different algorithms to group the snack images.
 
 ## 1. KMeans
