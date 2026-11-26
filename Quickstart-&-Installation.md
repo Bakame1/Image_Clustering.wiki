@@ -1,5 +1,3 @@
-# Quickstart & Installation
-
 This page provides the essential steps to get the SNACK Image Clustering pipeline running.
 
 ## 1. Prerequisites
