@@ -1,5 +1,3 @@
-# Results & Analysis
-
 After running the full pipeline, we compared the performance of all algorithm-descriptor combinations. The key findings are summarized below.
 
 ## Overall Performance
