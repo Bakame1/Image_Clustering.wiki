@@ -1,6 +1,6 @@
 # SNACK Clustering Wiki
 
-## **[[Home]]**
+* ## **[[Home]]**
 
 ---
 
@@ -16,7 +16,7 @@
 
 ### 📊 Results & Support
 *   **[Results & Analysis](Results-&-Analysis)**
+*   **[Troubleshooting & Improvement Roadmap](Troubleshooting-&-Improvement-Roadmap)**
 
 ---
 
-*   **[Troubleshooting & Improvement Roadmap](Troubleshooting-&-Improvement-Roadmap)**
