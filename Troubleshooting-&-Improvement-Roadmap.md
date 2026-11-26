@@ -1,5 +1,3 @@
-# Troubleshooting & Improvement Roadmap
-
 ## 🛠 Troubleshooting
 
 ### TensorFlow and Python Version Incompatibility
