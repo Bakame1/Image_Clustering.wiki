@@ -10,7 +10,7 @@ The goal is to build an unsupervised AI model that can group **952 images** of s
 ## 🚀 Getting Started
 
 New to the project? Start here:
-1.  **[Quickstart & Installation](Quickstart-&-Installation)**: Get the project running on your machine.
+1.  **[Quickstart & Installation|Quickstart-&-Installation]**: Get the project running on your machine.
 2.  **[Project Architecture](Project-Architecture)**: Understand how the code is organized.
 3.  **[Dashboard Guide](Dashboard-Guide)**: Learn how to use the interactive results dashboard.
 
