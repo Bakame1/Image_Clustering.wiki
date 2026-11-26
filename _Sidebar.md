@@ -1,8 +1,5 @@
 # SNACK Clustering Wiki
 
-**[[Home]]**
-
----
 ### 🚀 Getting Started
 *   [[Quickstart & Installation]]
 *   [[Project Architecture]]
